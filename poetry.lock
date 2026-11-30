@@ -553,14 +553,14 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pyptt"
-version = "2.3.19"
+version = "2.3.20"
 description = "PyPtt github: https://github.com/PyPtt/PyPtt"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "pyptt-2.3.19-py3-none-any.whl", hash = "sha256:6965e17ef4c0c6c752a2f10c542f73565f71492c914370bd5289ddb04a91507a"},
-    {file = "pyptt-2.3.19.tar.gz", hash = "sha256:f2bd7c1a66881559d1ef307636166e06c960b3a43a9d1a468dca87837c94bed0"},
+    {file = "pyptt-2.3.20-py3-none-any.whl", hash = "sha256:cd342b8811b8f987483305e3ddbcaab2e85dc833127eebec9f75e2b412ae222c"},
+    {file = "pyptt-2.3.20.tar.gz", hash = "sha256:12686b2ee5610d41d79143c5b2822099f29295cd222a86e42c8ff21def39ea64"},
 ]
 
 [package.dependencies]
@@ -1021,4 +1021,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<4.0"
-content-hash = "54951e8b3eb90aa8a2304c35f59f17fd6252115797d0a15bd03a0c3b8058f5dd"
+content-hash = "f65f496873163bda9cc87fb9a6df7f0ecc33c41ad19842fceba8be40094f8938"
