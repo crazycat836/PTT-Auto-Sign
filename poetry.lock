@@ -553,14 +553,14 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pyptt"
-version = "2.4.1"
+version = "2.4.5"
 description = "PyPtt github: https://github.com/PyPtt/PyPtt"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "pyptt-2.4.1-py3-none-any.whl", hash = "sha256:584612108392efb0c681cea79c0e5431908905277296ffba8ed7e443d4d3d896"},
-    {file = "pyptt-2.4.1.tar.gz", hash = "sha256:22b4834709271e25aba9e4da3d5420484ae4a8a3a0b74bb247e1a188cb641482"},
+    {file = "pyptt-2.4.5-py3-none-any.whl", hash = "sha256:33a5ba01360e09f294f1849ebb3efe2c8b72597e78393aaeb9a44d7b0b1ca08f"},
+    {file = "pyptt-2.4.5.tar.gz", hash = "sha256:7b0221d1b9cd51942b41317eeb946ee4cbadd72a617a6995467500a7073dd666"},
 ]
 
 [package.dependencies]
@@ -573,7 +573,7 @@ websockets = ">=12"
 
 [package.extras]
 api = ["fastapi", "uvicorn[standard]"]
-dev = ["Furo", "flake8", "pygments (>=2.15)", "pyte", "pytest", "python-dotenv", "sphinx", "sphinx-copybutton", "sphinx-sitemap"]
+dev = ["Furo", "fastapi", "flake8", "httpx", "pygments (>=2.15)", "pyte", "pytest", "python-dotenv", "sphinx", "sphinx-copybutton", "sphinx-sitemap"]
 
 [[package]]
 name = "pytest"
@@ -1021,4 +1021,4 @@ files = [
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11,<4.0"
-content-hash = "17419835c319e414ae99a98b6e7f1ef3b77dff727d3862d84bdceb26b865646c"
+content-hash = "355ccbd59d857d0d8ed08fd5398ef1eff7e74014c62025f58fcf41e58febf501"
